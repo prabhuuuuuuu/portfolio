@@ -1,10 +1,8 @@
 "use client";
 
 import { FormEvent, useState } from "react";
-import { motion } from "framer-motion";
-import { fadeUp, stagger, viewportOnce } from "@/lib/motion";
+import { ArrowUpRight, Send } from "lucide-react";
 import { socials } from "@/lib/portfolio-data";
-import { Magnetic } from "@/components/motion/Magnetic";
 
 export function ContactSection() {
   const [contactStatus, setContactStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
@@ -38,7 +36,7 @@ export function ContactSection() {
 
       form.reset();
       setContactStatus("success");
-      setContactMessage("Message sent. I will reply soon.");
+      setContactMessage("Message sent — I'll get back to you soon.");
     } catch (error) {
       setContactStatus("error");
       setContactMessage(error instanceof Error ? error.message : "Message could not be sent.");
@@ -46,100 +44,104 @@ export function ContactSection() {
   };
 
   return (
-    <section id="contact">
-      <motion.div
-        className="section-head"
-        initial="hidden"
-        animate="show"
-        variants={stagger(0.08, 0.2)}
-      >
-        <motion.p variants={fadeUp} className="label">
-          04. spec // reach out
-        </motion.p>
-        <motion.h2 variants={fadeUp} className="display">
-          Let&apos;s Connect
-        </motion.h2>
-      </motion.div>
+    <section id="contact" className="sheet-section">
+      <div className="band-head band-head--first">
+        <div className="band-head__left">
+          <h1>Get in Touch</h1>
+          <span className="band-head__num">CONTACT</span>
+        </div>
+        <span className="eyebrow">Chennai · IST</span>
+      </div>
 
-      <div className="contact-grid">
-        <motion.div
-          initial="hidden"
-          whileInView="show"
-          viewport={viewportOnce}
-          variants={stagger(0.08)}
-        >
-          <motion.p variants={fadeUp} className="label" style={{ marginBottom: 32 }}>
-            form.contact
-          </motion.p>
+      <div className="band-body">
+        <p className="notes-shelf-intro">
+          Interested in tactile sensing, physical AI, sim-to-real robotics, or research
+          collaborations? Sign the guestbook below or reach out directly.
+        </p>
 
-          <form onSubmit={handleContactSubmit} style={{ display: "grid", gap: 28 }}>
-            <motion.div variants={fadeUp} className="field">
-              <label htmlFor="contact-name">Name</label>
-              <input id="contact-name" name="name" type="text" placeholder="Name" required />
-            </motion.div>
-            <motion.div variants={fadeUp} className="field">
-              <label htmlFor="contact-email">Email</label>
-              <input id="contact-email" name="email" type="email" placeholder="Email" required />
-            </motion.div>
-            <input aria-hidden="true" tabIndex={-1} name="company" type="text" autoComplete="off" className="hidden" />
-            <motion.div variants={fadeUp} className="field">
+        <div className="contact-grid">
+          <form onSubmit={handleContactSubmit} style={{ display: "grid", gap: 16 }}>
+            <div className="field">
+              <label htmlFor="contact-name">Your name</label>
+              <input id="contact-name" name="name" type="text" placeholder="Jane Doe" required />
+            </div>
+
+            <div className="field">
+              <label htmlFor="contact-email">Email address</label>
+              <input
+                id="contact-email"
+                name="email"
+                type="email"
+                placeholder="jane@example.com"
+                required
+              />
+            </div>
+
+            <input
+              aria-hidden="true"
+              tabIndex={-1}
+              name="company"
+              type="text"
+              autoComplete="off"
+              className="hidden"
+            />
+
+            <div className="field">
               <label htmlFor="contact-message">Message</label>
-              <textarea id="contact-message" name="message" placeholder="Message..." rows={4} required />
-            </motion.div>
+              <textarea
+                id="contact-message"
+                name="message"
+                placeholder="Tell me about what you're building or researching..."
+                rows={4}
+                required
+              />
+            </div>
 
-            <motion.div
-              variants={fadeUp}
-              style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 20, marginTop: 8 }}
-            >
-              <Magnetic>
-                <button
-                  type="submit"
-                  disabled={contactStatus === "sending"}
-                  className="btn btn--accent"
-                  style={{ opacity: contactStatus === "sending" ? 0.6 : 1 }}
-                >
-                  <span className="btn__tick" />
-                  <span>{contactStatus === "sending" ? "Sending..." : "Submit"}</span>
-                </button>
-              </Magnetic>
+            <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 14 }}>
+              <button
+                type="submit"
+                disabled={contactStatus === "sending"}
+                className="btn btn--primary"
+                style={{ opacity: contactStatus === "sending" ? 0.65 : 1 }}
+              >
+                <Send size={13} strokeWidth={1.8} aria-hidden />
+                <span>{contactStatus === "sending" ? "Sending..." : "Send message"}</span>
+              </button>
+
               {contactMessage ? (
                 <p
                   role="status"
-                  className="telemetry"
-                  style={{ color: contactStatus === "error" ? "#ff5d5d" : "var(--accent)", margin: 0 }}
+                  style={{
+                    margin: 0,
+                    fontSize: "0.84rem",
+                    color: contactStatus === "error" ? "#c9443e" : "var(--sage)",
+                  }}
                 >
                   {contactMessage}
                 </p>
               ) : null}
-            </motion.div>
+            </div>
           </form>
-        </motion.div>
 
-        <motion.div
-          initial="hidden"
-          whileInView="show"
-          viewport={viewportOnce}
-          variants={stagger(0.08, 0.1)}
-        >
-          <motion.p variants={fadeUp} className="label" style={{ marginBottom: 24 }}>
-            socials.json :
-          </motion.p>
-          <motion.ul variants={stagger(0.08)} className="socials">
-            {socials.map((s) => (
-              <motion.li key={s.id} variants={fadeUp}>
-                <a
-                  href={s.href}
-                  target={s.external ? "_blank" : undefined}
-                  rel={s.external ? "noreferrer" : undefined}
-                >
-                  <em>{s.glyph}</em>
-                  <span style={{ overflowWrap: "anywhere" }}>{s.label}</span>
-                  <span aria-hidden>{s.external ? "↗" : "→"}</span>
-                </a>
-              </motion.li>
-            ))}
-          </motion.ul>
-        </motion.div>
+          <div style={{ display: "grid", gap: 10 }}>
+            <span className="eyebrow">Direct channels</span>
+            <ul className="socials">
+              {socials.map((s) => (
+                <li key={s.id}>
+                  <a
+                    href={s.href}
+                    target={s.external ? "_blank" : undefined}
+                    rel={s.external ? "noreferrer" : undefined}
+                  >
+                    <em>{s.glyph}</em>
+                    <span style={{ overflowWrap: "anywhere" }}>{s.label}</span>
+                    <ArrowUpRight size={14} strokeWidth={1.75} aria-hidden />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
   );
