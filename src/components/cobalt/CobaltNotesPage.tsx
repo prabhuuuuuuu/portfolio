@@ -60,14 +60,6 @@ export function CobaltNotesPage() {
     () => WRITING_ENTRIES.filter((w) => w.pdfPath).length,
     [],
   );
-  const totalPagesCount = useMemo(
-    () =>
-      WRITING_ENTRIES.reduce(
-        (acc, w) => acc + (w.pdfPages > 0 ? w.pdfPages : w.notePages),
-        0,
-      ),
-    [],
-  );
 
   return (
     <div className="cobalt-page">
@@ -195,11 +187,9 @@ export function CobaltNotesPage() {
               <div>
                 <h1 className="sec-title">research notes</h1>
                 <p className="sec-lede">
-                  {WRITING_ENTRIES.length} notes · {totalPdfCount} full
-                  multi-page PDFs · {totalPagesCount}+ pages pulled directly
-                  from my Samsung Notes <em>Sentrix / Research</em>,{" "}
-                  <em>FastUMI</em>, and <em>Robotics</em> folders. Click any
-                  card to read the full PDF and handwritten diagrams.
+                  notes i made while studying various research papers and
+                  courses, will keep this one updated · last updated Dec 29,
+                  2026.
                 </p>
               </div>
               <SectionSpotArt kind="writings" />

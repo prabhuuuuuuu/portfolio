@@ -347,14 +347,11 @@ function WritingsView({
             writings
           </h1>
           <p className="sec-lede">
-            {WRITING_ENTRIES.length} handwritten Samsung Notes sheets,
-            derivations, and annotated robotics diagrams from my{" "}
-            <em>Sentrix / Research</em> &amp; <em>Robotics</em> folders — with
-            full companion PDFs attached inside and a visual grid at{" "}
+            notes i made while studying various research papers and courses,
+            will keep this one updated · last updated Dec 29, 2026.{" "}
             <a className="ink-link" href="/notes">
-              /notes <CobaltIcon name="arrow" />
+              visual grid <CobaltIcon name="arrow" />
             </a>
-            .
           </p>
         </div>
         <SectionSpotArt kind="writings" />
