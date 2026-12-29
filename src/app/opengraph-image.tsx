@@ -7,7 +7,7 @@ export const size = {
 
 export const contentType = "image/png";
 
-const ACCENT = "#00fc35";
+const ACCENT = "#34d399";
 
 export default function OpenGraphImage() {
   return new ImageResponse(
@@ -18,11 +18,8 @@ export default function OpenGraphImage() {
           width: "100%",
           height: "100%",
           padding: "56px",
-          background: "#050505",
-          backgroundImage:
-            "linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px)",
-          backgroundSize: "60px 60px",
-          color: "#f2f2f0",
+          background: "#0a0a0a",
+          color: "#ededed",
           fontFamily: "Inter, system-ui, sans-serif",
         }}
       >
@@ -32,8 +29,10 @@ export default function OpenGraphImage() {
             flexDirection: "column",
             justifyContent: "space-between",
             width: "100%",
-            border: "1px solid rgba(255,255,255,0.18)",
-            padding: "48px",
+            border: "1px solid rgba(255,255,255,0.1)",
+            borderRadius: "16px",
+            background: "#111111",
+            padding: "52px",
           }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "22px" }}>
@@ -41,55 +40,51 @@ export default function OpenGraphImage() {
               style={{
                 display: "flex",
                 alignItems: "center",
-                gap: 14,
+                gap: 12,
                 color: ACCENT,
                 fontSize: 20,
-                letterSpacing: "0.16em",
-                textTransform: "uppercase",
+                fontWeight: 500,
               }}
             >
-              <div style={{ width: 10, height: 10, background: ACCENT }} />
-              Physical AI Researcher &amp; Student
+              <div style={{ width: 10, height: 10, borderRadius: "50%", background: ACCENT }} />
+              Building Physical AI @ Sentrix Robotics
             </div>
             <div
               style={{
                 display: "flex",
-                flexDirection: "column",
-                fontSize: 84,
-                fontWeight: 500,
-                lineHeight: 0.92,
-                letterSpacing: "-0.05em",
+                fontSize: 68,
+                fontWeight: 600,
+                lineHeight: 1.05,
+                letterSpacing: "-0.04em",
               }}
             >
-              <span>Pranav Prashant</span>
-              <span style={{ color: "#8f8f8a", fontWeight: 300 }}>Shewale</span>
+              <span>Pranav Prashant Shewale</span>
             </div>
-            <div style={{ maxWidth: 820, color: "#8f8f8a", fontSize: 28, lineHeight: 1.4 }}>
-              Physical AI researcher working on tactile sensing, sim-to-real reinforcement learning, and perception systems for robots.
+            <div style={{ maxWidth: 860, color: "#888888", fontSize: 26, lineHeight: 1.48 }}>
+              Tactile Universal Manipulation Interfaces (UMIs), edge-compute robotics hardware, and visuotactile-action policies for dexterous manipulation.
             </div>
           </div>
 
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
             <div style={{ display: "flex", gap: "10px" }}>
-              {["Physical AI", "Reinforcement Learning", "PyTorch", "Computer Vision"].map((item) => (
+              {["Physical AI", "Tactile UMIs", "Neo-VTLA", "Jetson Orin NX"].map((item) => (
                 <div
                   key={item}
                   style={{
-                    border: "1px solid rgba(255,255,255,0.18)",
+                    border: "1px solid rgba(255,255,255,0.1)",
+                    background: "#161616",
+                    borderRadius: "6px",
                     padding: "8px 14px",
                     fontSize: 18,
-                    letterSpacing: "0.08em",
-                    textTransform: "uppercase",
-                    color: "#f2f2f0",
+                    color: "#d4d4d4",
                   }}
                 >
                   {item}
                 </div>
               ))}
             </div>
-            <div style={{ display: "flex", gap: 8, color: "#55555a", fontSize: 18, letterSpacing: "0.14em", textTransform: "uppercase" }}>
-              <span>SIM_TO_REAL:</span>
-              <span style={{ color: ACCENT }}>ACTIVE</span>
+            <div style={{ display: "flex", color: "#666666", fontSize: 18 }}>
+              VIT Chennai · CAIR IIT Mandi
             </div>
           </div>
         </div>

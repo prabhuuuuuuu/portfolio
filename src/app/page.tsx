@@ -1,5 +1,5 @@
-import { HeroSection } from "@/components/sections/HeroSection";
+import { CobaltPortfolio } from "@/components/cobalt/CobaltPortfolio";
 
 export default function HomePage() {
-  return <HeroSection />;
+  return <CobaltPortfolio />;
 }

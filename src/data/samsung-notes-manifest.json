@@ -1,0 +1,840 @@
+[
+  {
+    "slug": "pi1",
+    "title": "π₁: Action-Native Pre-training",
+    "subtitle": "Long-horizon reasoning & dexterous control from Physical Intelligence",
+    "folder": "Sentrix / Research",
+    "topic": "vla",
+    "topicLabel": "VLA & Policies",
+    "date": "Dec 2026",
+    "year": "2026",
+    "notePages": 3,
+    "pdfPath": null,
+    "pdfPages": 0,
+    "pdfMb": 0.0,
+    "coverImage": "/notes/library/pi1/cover.jpg",
+    "galleryImages": [
+      "/notes/library/pi1/page-1.png",
+      "/notes/library/pi1/page-2.png"
+    ],
+    "summary": "Action treated as a first-class modality from the start of pre-training rather than a late add-on to a frozen VLM, integrating RL directly via an attached value expert.",
+    "takeaways": [
+      "Starts from a text-only language model (Qwen3 8B) and trains a vision encoder from scratch jointly with actions on internet, egocentric human video, and robot data.",
+      "Single generation expert predicts continuous actions and future video jointly. Video prediction is training-only, adding zero inference overhead.",
+      "Integrates RL directly into pre-training via an attached value expert that scores action advantages in a loop."
+    ],
+    "tags": [
+      "VLA",
+      "Action-Native",
+      "Value Expert",
+      "RL Pre-training"
+    ]
+  },
+  {
+    "slug": "n0-vtla",
+    "title": "N0-VTLA / Neo-VTLA",
+    "subtitle": "Vision-tactile-language-action fusion for contact-rich manipulation",
+    "folder": "Sentrix / Research",
+    "topic": "tactile",
+    "topicLabel": "Tactile Sensing",
+    "date": "Dec 2026",
+    "year": "2026",
+    "notePages": 33,
+    "pdfPath": "/notes/library/n0-vtla/paper.pdf",
+    "pdfPages": 29,
+    "pdfMb": 4.7,
+    "coverImage": "/notes/library/n0-vtla/cover.jpg",
+    "galleryImages": [
+      "/notes/library/n0-vtla/page-1.jpg",
+      "/notes/library/n0-vtla/page-2.jpg",
+      "/notes/library/n0-vtla/page-3.jpg"
+    ],
+    "summary": "Annotated study of Neo-VTLA / N0-VTLA fusing high-resolution tactile feedback with vision-language-action policies for dexterous contact-rich tasks.",
+    "takeaways": [
+      "Bridges visual-language semantic planning with fine-grained local tactile contact representation.",
+      "Examines cross-modal token alignment between RGB cameras and tactile taxel streams during closed-loop execution.",
+      "Directly informs Sentrix Robotics tactile UMI multimodal data collection design."
+    ],
+    "tags": [
+      "VTLA",
+      "Tactile Fusion",
+      "Multimodal VLA",
+      "Manipulation"
+    ]
+  },
+  {
+    "slug": "maniwav",
+    "title": "ManiWAV",
+    "subtitle": "Learning robot manipulation from in-the-wild audio-visual data",
+    "folder": "Sentrix / Research",
+    "topic": "tactile",
+    "topicLabel": "Tactile Sensing",
+    "date": "Dec 2026",
+    "year": "2026",
+    "notePages": 20,
+    "pdfPath": "/notes/library/maniwav/paper.pdf",
+    "pdfPages": 16,
+    "pdfMb": 17.2,
+    "coverImage": "/notes/library/maniwav/cover.jpg",
+    "galleryImages": [],
+    "summary": "Ear-in-hand audio-visual UMI device capturing contact vibration acoustics alongside wrist RGB to learn contact-rich manipulation policies in the wild.",
+    "takeaways": [
+      "Pairs an affordable contact microphone directly on a handheld UMI gripper to capture surface texture, slip, and impact audio cues.",
+      "Demonstrates that contact acoustics complement vision when fingers occlude the contact patch.",
+      "Data augmentation strategies make audio-visual policies robust to ambient real-world noise."
+    ],
+    "tags": [
+      "UMI",
+      "Audio-Visual",
+      "Contact Sensing",
+      "In-the-Wild"
+    ]
+  },
+  {
+    "slug": "molmoact",
+    "title": "MolmoAct",
+    "subtitle": "Action reasoning models that can reason in space",
+    "folder": "Sentrix / Research",
+    "topic": "vla",
+    "topicLabel": "VLA & Policies",
+    "date": "Nov 2026",
+    "year": "2026",
+    "notePages": 65,
+    "pdfPath": "/notes/library/molmoact/paper.pdf",
+    "pdfPages": 61,
+    "pdfMb": 21.1,
+    "coverImage": "/notes/library/molmoact/cover.jpg",
+    "galleryImages": [
+      "/notes/library/molmoact/page-1.jpg",
+      "/notes/library/molmoact/page-2.jpg",
+      "/notes/library/molmoact/page-3.jpg"
+    ],
+    "summary": "Action reasoning model generating explicit 2D visual trajectory traces and depth-aware tokens before decoding low-level robot control actions.",
+    "takeaways": [
+      "Decomposes manipulation into depth perception tokens, visual 2D end-effector traces, and executable action chunks.",
+      "Visual trajectory traces allow steerable, interpretable human-in-the-loop correction at test time.",
+      "Strong zero-shot spatial generalization across cluttered tabletop scenes."
+    ],
+    "tags": [
+      "Action Reasoning",
+      "Spatial Traces",
+      "VLA",
+      "Steerability"
+    ]
+  },
+  {
+    "slug": "fastumi-100k",
+    "title": "FastUMI-100k",
+    "subtitle": "Advancing data scaling for real-world robot manipulation",
+    "folder": "Sentrix / Research / FastUMI",
+    "topic": "robotics",
+    "topicLabel": "UMI & Hardware",
+    "date": "Nov 2026",
+    "year": "2026",
+    "notePages": 12,
+    "pdfPath": "/notes/library/fastumi-100k/paper.pdf",
+    "pdfPages": 9,
+    "pdfMb": 5.6,
+    "coverImage": "/notes/library/fastumi-100k/cover.jpg",
+    "galleryImages": [
+      "/notes/library/fastumi-100k/page-1.jpg",
+      "/notes/library/fastumi-100k/page-2.jpg"
+    ],
+    "summary": "Large-scale 100k-trajectory handheld Universal Manipulation Interface dataset demonstrating hardware-decoupled human demonstration scaling.",
+    "takeaways": [
+      "Decouples demonstration collection from robot embodiment using a lightweight, calibrated handheld gripper.",
+      "Benchmarks scaling laws across data volume, scene diversity, and cross-embodiment policy transfer.",
+      "Key reference for Sentrix tactile UMI ergonomics, calibration, and data throughput."
+    ],
+    "tags": [
+      "FastUMI",
+      "Data Scaling",
+      "Handheld UMI",
+      "Dataset"
+    ]
+  },
+  {
+    "slug": "fastumi",
+    "title": "FastUMI",
+    "subtitle": "Scalable and hardware-independent universal manipulation interface",
+    "folder": "Sentrix / Research / FastUMI",
+    "topic": "robotics",
+    "topicLabel": "UMI & Hardware",
+    "date": "Oct 2026",
+    "year": "2026",
+    "notePages": 21,
+    "pdfPath": "/notes/library/fastumi/paper.pdf",
+    "pdfPages": 17,
+    "pdfMb": 30.0,
+    "coverImage": "/notes/library/fastumi/cover.jpg",
+    "galleryImages": [
+      "/notes/library/fastumi/page-1.jpg",
+      "/notes/library/fastumi/page-2.jpg",
+      "/notes/library/fastumi/page-3.jpg",
+      "/notes/library/fastumi/page-4.jpg"
+    ],
+    "summary": "Hardware-agnostic UMI gripper architecture combining RealSense tracking, compact mechanical design, and direct mapping to diverse robot arms.",
+    "takeaways": [
+      "Replaces expensive teleoperation rigs with a portable, low-cost handheld data collection interface.",
+      "Achieves accurate 6-DoF pose tracking without fragile external motion-capture cages.",
+      "Annotated breakdown of mechanical tolerances, camera placement, and kinematic remapping."
+    ],
+    "tags": [
+      "UMI",
+      "Pose Tracking",
+      "Hardware Design",
+      "Teleop-Free"
+    ]
+  },
+  {
+    "slug": "hawor",
+    "title": "HaWoR",
+    "subtitle": "World-space hand motion reconstruction from egocentric videos",
+    "folder": "Sentrix / Research",
+    "topic": "robotics",
+    "topicLabel": "UMI & Hardware",
+    "date": "Oct 2026",
+    "year": "2026",
+    "notePages": 18,
+    "pdfPath": "/notes/library/hawor/paper.pdf",
+    "pdfPages": 13,
+    "pdfMb": 2.1,
+    "coverImage": "/notes/library/hawor/cover.jpg",
+    "galleryImages": [
+      "/notes/library/hawor/page-1.jpg",
+      "/notes/library/hawor/page-2.jpg",
+      "/notes/library/hawor/page-3.jpg",
+      "/notes/library/hawor/page-4.jpg",
+      "/notes/library/hawor/page-5.jpg",
+      "/notes/library/hawor/page-6.jpg"
+    ],
+    "summary": "Reconstructs metric 3D human hand trajectories in world coordinates from monocular egocentric video by combining SLAM camera trajectories with hand pose estimation.",
+    "takeaways": [
+      "Separates camera ego-motion estimation from hand-space reconstruction, then fuses them into global world coordinates.",
+      "Handles rapid head motion and partial hand occlusion common in everyday manipulation videos.",
+      "Directly relevant to harvesting human manipulation priors from egocentric datasets."
+    ],
+    "tags": [
+      "Egocentric Video",
+      "3D Hand Pose",
+      "World-Space",
+      "Human Priors"
+    ]
+  },
+  {
+    "slug": "touchscale",
+    "title": "TouchScale",
+    "subtitle": "500 hours of large-scale tactile interaction with capacitive e-skin",
+    "folder": "Sentrix / Research",
+    "topic": "tactile",
+    "topicLabel": "Tactile Sensing",
+    "date": "Oct 2026",
+    "year": "2026",
+    "notePages": 25,
+    "pdfPath": "/notes/library/touchscale/paper.pdf",
+    "pdfPages": 22,
+    "pdfMb": 9.5,
+    "coverImage": "/notes/library/touchscale/cover.jpg",
+    "galleryImages": [],
+    "summary": "Collects 87,000 episodes across 2,000 tasks using capacitive e-skin gloves (880 taxels each) to prove scaling tactile dynamics sharpens robot policies.",
+    "takeaways": [
+      "Combines egocentric context views with wrist cameras revealing finger approach, wrap, and contact geometry.",
+      "TouchAnything predicts touch directly from vision and tests cross-sensor transfer to unseen tactile hardware.",
+      "Hiera-B & N0 test whether learning tactile dynamics sharpens visual encoders and teaches robot policies to predict future contact changes."
+    ],
+    "tags": [
+      "Capacitive E-Skin",
+      "880 Taxels",
+      "Cross-Sensor Transfer",
+      "Scaling"
+    ]
+  },
+  {
+    "slug": "x-tokenizer",
+    "title": "X-Tokenizer",
+    "subtitle": "Cross-embodiment action tokenization across 15+ robot platforms",
+    "folder": "Sentrix / Research",
+    "topic": "vla",
+    "topicLabel": "VLA & Policies",
+    "date": "Oct 2026",
+    "year": "2026",
+    "notePages": 33,
+    "pdfPath": "/notes/library/x-tokenizer/paper.pdf",
+    "pdfPages": 27,
+    "pdfMb": 17.9,
+    "coverImage": "/notes/library/x-tokenizer/cover.jpg",
+    "galleryImages": [
+      "/notes/library/x-tokenizer/page-1.jpg",
+      "/notes/library/x-tokenizer/page-2.jpg",
+      "/notes/library/x-tokenizer/page-3.jpg",
+      "/notes/library/x-tokenizer/page-4.jpg",
+      "/notes/library/x-tokenizer/page-5.jpg",
+      "/notes/library/x-tokenizer/page-6.jpg"
+    ],
+    "summary": "Unified action tokenization scheme spanning Franka, UR5, Piper, ViperX, ARX5, WidowX, GoogleRobot, AgiBot, UMI, and humanoid embodiments.",
+    "takeaways": [
+      "Compresses continuous multi-DoF robot action chunks into discrete tokens that preserve high-frequency control precision.",
+      "Evaluated across 15 distinct robot morphologies including UMI handheld grippers and bimanual arms.",
+      "Reduces autoregressive decoding latency compared to naive per-dimension binning."
+    ],
+    "tags": [
+      "Action Tokenization",
+      "Cross-Embodiment",
+      "VLA",
+      "UMI"
+    ]
+  },
+  {
+    "slug": "slipsense",
+    "title": "SlipSense",
+    "subtitle": "Incipient slip detection for closed-loop tactile grasping",
+    "folder": "Sentrix / Research",
+    "topic": "tactile",
+    "topicLabel": "Tactile Sensing",
+    "date": "Oct 2026",
+    "year": "2026",
+    "notePages": 22,
+    "pdfPath": "/notes/library/slipsense/paper.pdf",
+    "pdfPages": 20,
+    "pdfMb": 6.3,
+    "coverImage": "/notes/library/slipsense/cover.jpg",
+    "galleryImages": [],
+    "summary": "Real-time incipient slip detection using high-rate tactile signals to modulate grip force before an object drops or deforms.",
+    "takeaways": [
+      "Detects micro-vibrations and tangential shear transitions milliseconds before macro-slip occurs.",
+      "Enables adaptive minimum-force grasping for fragile objects without prior mass or friction knowledge.",
+      "Key signal-processing reference for Sentrix fingertip taxel firmware."
+    ],
+    "tags": [
+      "Slip Detection",
+      "Shear Force",
+      "Tactile Control",
+      "Grasping"
+    ]
+  },
+  {
+    "slug": "grasp-taxonomy",
+    "title": "The GRASP Taxonomy of Human Grasp Types",
+    "subtitle": "33 human grasp configurations organized by opposition & virtual fingers",
+    "folder": "Sentrix / Research",
+    "topic": "tactile",
+    "topicLabel": "Tactile Sensing",
+    "date": "Oct 2026",
+    "year": "2026",
+    "notePages": 14,
+    "pdfPath": "/notes/library/grasp-taxonomy/paper.pdf",
+    "pdfPages": 12,
+    "pdfMb": 1.8,
+    "coverImage": "/notes/library/grasp-taxonomy/cover.jpg",
+    "galleryImages": [],
+    "summary": "Foundational 33-class taxonomy classifying human grasps by power vs. precision, opposition type (pad, palm, side), and thumb abduction.",
+    "takeaways": [
+      "Maps 33 distinct functional human grasp types into a compact matrix of power/intermediate/precision and virtual finger counts.",
+      "Provides a structured ontology for labeling dexterous human glove datasets and evaluating robot hand coverage.",
+      "Directly guides taxel placement priorities on tactile motion-capture gloves."
+    ],
+    "tags": [
+      "GRASP Taxonomy",
+      "Dexterous Hands",
+      "Human Manipulation",
+      "Ontology"
+    ]
+  },
+  {
+    "slug": "flow-matching",
+    "title": "Flow Matching & Diffusion (MIT 6.S184)",
+    "subtitle": "Handwritten ODE vector fields, probability paths & Euler simulation",
+    "folder": "Sentrix / Research",
+    "topic": "diffusion",
+    "topicLabel": "Diffusion & Math",
+    "date": "Oct 2026",
+    "year": "2026",
+    "notePages": 4,
+    "pdfPath": null,
+    "pdfPages": 0,
+    "pdfMb": 0.0,
+    "coverImage": "/notes/library/flow-matching/cover.jpg",
+    "galleryImages": [
+      "/notes/library/flow-matching/page-1.jpg",
+      "/notes/library/flow-matching/page-2.jpg",
+      "/notes/library/flow-matching/page-3.jpg"
+    ],
+    "summary": "First-principles handwritten derivations of continuous-time flow models mapping noise distributions to data manifolds via learned velocity fields u_t(x).",
+    "takeaways": [
+      "Formulates generative trajectories X:[0,1] -> R^d governed by ODE dX_t/dt = u_t(X_t) with flow map psi_t(x_0).",
+      "Works through the closed-form linear ODE proof u_t(x) = -theta*x => psi_t(x_0) = exp(-theta*t)*x_0.",
+      "Step-by-step Euler integration algorithm for sampling continuous trajectories, directly transferable to flow-matching robot policies."
+    ],
+    "tags": [
+      "Flow Matching",
+      "ODEs",
+      "MIT 6.S184",
+      "Generative Control"
+    ]
+  },
+  {
+    "slug": "flow-matching-pdf",
+    "title": "Flow Matching & Diffusion Lecture Notes",
+    "subtitle": "Full 32-page annotated PDF companion for generative control",
+    "folder": "Sentrix / Research",
+    "topic": "diffusion",
+    "topicLabel": "Diffusion & Math",
+    "date": "Oct 2026",
+    "year": "2026",
+    "notePages": 32,
+    "pdfPath": "/notes/library/flow-matching-pdf/paper.pdf",
+    "pdfPages": 28,
+    "pdfMb": 24.0,
+    "coverImage": "/notes/library/flow-matching-pdf/cover.jpg",
+    "galleryImages": [
+      "/notes/library/flow-matching-pdf/page-1.jpg"
+    ],
+    "summary": "Annotated 32-page mathematical reference covering conditional flow matching, score matching, SDE/ODE duality, and guided sampling.",
+    "takeaways": [
+      "Unifies diffusion SDEs and deterministic flow-matching ODEs under one vector-field training objective.",
+      "Derives conditional flow matching loss showing marginal intractability disappears via per-sample conditioning.",
+      "Foundational math behind pi_0, Diffusion Policy, and TacDiffusion action heads."
+    ],
+    "tags": [
+      "Flow Matching",
+      "Score Matching",
+      "SDE/ODE",
+      "Full PDF"
+    ]
+  },
+  {
+    "slug": "fast-slow-vla",
+    "title": "Asynchronous Fast-Slow VLA for Whole Body",
+    "subtitle": "Decoupling slow VLM reasoning from high-rate motor control",
+    "folder": "Sentrix / Research",
+    "topic": "vla",
+    "topicLabel": "VLA & Policies",
+    "date": "Sep 2026",
+    "year": "2026",
+    "notePages": 17,
+    "pdfPath": "/notes/library/fast-slow-vla/paper.pdf",
+    "pdfPages": 14,
+    "pdfMb": 10.4,
+    "coverImage": "/notes/library/fast-slow-vla/cover.jpg",
+    "galleryImages": [],
+    "summary": "Dual-system VLA architecture running a semantic VLM asynchronously at low Hz while a lightweight visuomotor policy executes smooth high-frequency control.",
+    "takeaways": [
+      "Eliminates stop-and-go pauses caused by blocking on 200-500 ms VLM forward passes.",
+      "Aligns with hierarchical GPU/CPU control loops needed on edge hardware like Jetson Orin.",
+      "Directly relates to the asynchronous critic design in Look Before You Retry (LBYR)."
+    ],
+    "tags": [
+      "Fast-Slow VLA",
+      "Async Control",
+      "Whole-Body",
+      "Edge Latency"
+    ]
+  },
+  {
+    "slug": "tacdiffusion",
+    "title": "TacDiffusion",
+    "subtitle": "Force-domain diffusion for sub-millimeter precision assembly",
+    "folder": "Sentrix / Research",
+    "topic": "tactile",
+    "topicLabel": "Tactile Sensing",
+    "date": "Sep 2026",
+    "year": "2026",
+    "notePages": 10,
+    "pdfPath": "/notes/library/tacdiffusion/paper.pdf",
+    "pdfPages": 7,
+    "pdfMb": 8.2,
+    "coverImage": "/notes/library/tacdiffusion/cover.jpg",
+    "galleryImages": [],
+    "summary": "Generates 6D wrench commands (3D force + 3D torque) instead of brittle position targets, replacing hand-tuned insertion subtrees with a single diffusion policy.",
+    "takeaways": [
+      "Sub-millimeter assembly fails under pure position control; force-domain diffusion transfers zero-shot from a single task to novel geometries.",
+      "Processes tactile + spatial observations to output direct 6D wrench actions.",
+      "Compares Behavior Trees vs. State Machines: swaps fragile wiggle/force-threshold fallback subtrees for a clean diffusion insertion block."
+    ],
+    "tags": [
+      "6D Wrench",
+      "Diffusion Policy",
+      "Behavior Trees",
+      "Force Control"
+    ]
+  },
+  {
+    "slug": "reactive-diffusion-policy",
+    "title": "Reactive Diffusion Policy",
+    "subtitle": "Slow-fast visual-tactile policy learning for contact-rich manipulation",
+    "folder": "Sentrix / Research",
+    "topic": "tactile",
+    "topicLabel": "Tactile Sensing",
+    "date": "Sep 2026",
+    "year": "2026",
+    "notePages": 21,
+    "pdfPath": "/notes/library/reactive-diffusion-policy/paper.pdf",
+    "pdfPages": 18,
+    "pdfMb": 6.1,
+    "coverImage": "/notes/library/reactive-diffusion-policy/cover.jpg",
+    "galleryImages": [],
+    "summary": "Combines a slow latent diffusion policy for global trajectory planning with a fast tactile-conditioned asymmetric tokenizer for millisecond-scale reactive force control.",
+    "takeaways": [
+      "Standard action chunking is blind to sudden contact perturbations mid-chunk; fast tactile feedback closes the loop at high frequency.",
+      "Learns a latent action space that modulates chunked trajectories smoothly without jerky oscillations.",
+      "Demonstrates dramatic gains on wiping, peeling, and compliant bimanual tasks."
+    ],
+    "tags": [
+      "Reactive Control",
+      "Visual-Tactile",
+      "Diffusion Policy",
+      "Fast Loop"
+    ]
+  },
+  {
+    "slug": "fuse",
+    "title": "FuSe: Multisensory Finetuning for Generalist Policies",
+    "subtitle": "Fusing touch, sound, and vision into pretrained robot policies",
+    "folder": "Sentrix / Research",
+    "topic": "tactile",
+    "topicLabel": "Tactile Sensing",
+    "date": "Sep 2026",
+    "year": "2026",
+    "notePages": 10,
+    "pdfPath": "/notes/library/fuse/paper.pdf",
+    "pdfPages": 8,
+    "pdfMb": 4.1,
+    "coverImage": "/notes/library/fuse/cover.jpg",
+    "galleryImages": [],
+    "summary": "Finetunes pretrained visuomotor generalist policies with heterogeneous tactile and audio modalities using cross-modal contrastive & generative objectives.",
+    "takeaways": [
+      "Avoids pretraining from scratch when introducing new tactile/acoustic sensors onto an existing VLA backbone.",
+      "Uses multimodal language grounding to align touch and sound tokens with visual-semantic features.",
+      "Enables dark-room and occluded-object manipulation where vision alone fails."
+    ],
+    "tags": [
+      "Multisensory",
+      "Finetuning",
+      "Touch + Audio",
+      "Generalist VLA"
+    ]
+  },
+  {
+    "slug": "openvla",
+    "title": "OpenVLA & π₀ Architecture",
+    "subtitle": "Open-source 7B Vision-Language-Action model + architecture sketches",
+    "folder": "Sentrix / Research",
+    "topic": "vla",
+    "topicLabel": "VLA & Policies",
+    "date": "Sep 2026",
+    "year": "2026",
+    "notePages": 45,
+    "pdfPath": "/notes/library/openvla/paper.pdf",
+    "pdfPages": 37,
+    "pdfMb": 12.6,
+    "coverImage": "/notes/library/openvla/cover.jpg",
+    "galleryImages": [
+      "/notes/library/openvla/page-1.jpg",
+      "/notes/library/openvla/page-2.jpg"
+    ],
+    "summary": "Full 45-page annotated OpenVLA paper paired with handwritten architecture notes comparing OpenVLA, SmolVLA, LeRobot, GR00T, and π₀.",
+    "takeaways": [
+      "Maps the practical split: single-task fine-tuning at home (SmolVLA, LeRobot, GR00T, π₀) vs. cross-embodiment pre-training at frontier labs.",
+      "Breaks down SigLIP + DINOv2 fused visual encoder feeding Llama 2 with 256-bin action tokenization.",
+      "Core hacking takeaway: master clean single-task policy training before scaling up to full generalist VLAs."
+    ],
+    "tags": [
+      "OpenVLA",
+      "π₀",
+      "SigLIP",
+      "DINOv2",
+      "LeRobot"
+    ]
+  },
+  {
+    "slug": "vla-robotics-survey",
+    "title": "Vision-Language-Action Models for Robotics",
+    "subtitle": "Comprehensive 39-page annotated survey of modern VLA systems",
+    "folder": "Sentrix / Research",
+    "topic": "vla",
+    "topicLabel": "VLA & Policies",
+    "date": "Sep 2026",
+    "year": "2026",
+    "notePages": 39,
+    "pdfPath": "/notes/library/vla-robotics-survey/paper.pdf",
+    "pdfPages": 38,
+    "pdfMb": 7.3,
+    "coverImage": "/notes/library/vla-robotics-survey/cover.jpg",
+    "galleryImages": [],
+    "summary": "Annotated survey tracing the evolution from RT-1/RT-2 to OpenVLA, Octo, π₀, and tactile-conditioned foundation policies.",
+    "takeaways": [
+      "Systematically compares discrete action tokenization, continuous diffusion heads, and flow-matching decoders.",
+      "Catalogs embodiment gaps, dataset mixtures (OXE, DROID), and real-time inference bottlenecks.",
+      "Highlights tactile & force sensing as the critical missing modality in current VLA benchmarks."
+    ],
+    "tags": [
+      "VLA Survey",
+      "OXE",
+      "Action Heads",
+      "Embodied AI"
+    ]
+  },
+  {
+    "slug": "octo",
+    "title": "OCTO: An Open-Source Generalist Robot Policy",
+    "subtitle": "Transformer + diffusion action head trained on 800k OXE trajectories",
+    "folder": "Sentrix / Research",
+    "topic": "vla",
+    "topicLabel": "VLA & Policies",
+    "date": "Aug 2026",
+    "year": "2026",
+    "notePages": 19,
+    "pdfPath": "/notes/library/octo/paper.pdf",
+    "pdfPages": 17,
+    "pdfMb": 3.5,
+    "coverImage": "/notes/library/octo/cover.jpg",
+    "galleryImages": [],
+    "summary": "Lightweight open-source generalist transformer policy supporting flexible observation/action spaces and fast fine-tuning to novel cameras and robots.",
+    "takeaways": [
+      "Block-wise masked attention lets you swap in new sensors (e.g., wrist cameras or proprioception) during fine-tuning without breaking pretrained weights.",
+      "Diffusion action head handles multimodal human demonstration distributions far better than MSE regression.",
+      "Runs comfortably on consumer GPUs as a strong fine-tuning baseline."
+    ],
+    "tags": [
+      "OCTO",
+      "OXE",
+      "Diffusion Head",
+      "Generalist Policy"
+    ]
+  },
+  {
+    "slug": "act",
+    "title": "ACT: Action Chunking with Transformers",
+    "subtitle": "CVAE + Transformer encoder-decoder for low-cost bimanual imitation",
+    "folder": "Sentrix / Research",
+    "topic": "vla",
+    "topicLabel": "VLA & Policies",
+    "date": "Aug 2026",
+    "year": "2026",
+    "notePages": 22,
+    "pdfPath": "/notes/library/act/paper.pdf",
+    "pdfPages": 18,
+    "pdfMb": 5.1,
+    "coverImage": "/notes/library/act/cover.jpg",
+    "galleryImages": [
+      "/notes/library/act/page-1.jpg"
+    ],
+    "summary": "Predicts chunks of k future actions instead of single steps to break compounding error in behavioral cloning, using a VAE latent z for multimodal trajectories.",
+    "takeaways": [
+      "Processes multi-camera ResNet-18 visual features alongside proprioceptive joint positions.",
+      "Variational encoder compresses a full action chunk into a latent style variable z so the decoder models multimodal human demos cleanly.",
+      "Temporal ensembling over overlapping chunks yields smooth, low-jitter control on low-cost arms."
+    ],
+    "tags": [
+      "Imitation Learning",
+      "CVAE",
+      "Action Chunking",
+      "ALOHA"
+    ]
+  },
+  {
+    "slug": "tactile-vla",
+    "title": "Tactile-VLA",
+    "subtitle": "Unlocking vision-language-action models' physical knowledge for tactile generalizable manipulation",
+    "folder": "Sentrix / Research",
+    "topic": "tactile",
+    "topicLabel": "Tactile Sensing",
+    "date": "Mar 2026",
+    "year": "2026",
+    "notePages": 14,
+    "pdfPath": "/notes/library/tactile-vla/paper.pdf",
+    "pdfPages": 13,
+    "pdfMb": 18.4,
+    "coverImage": "/notes/library/tactile-vla/cover.jpg",
+    "galleryImages": [
+      "/notes/library/tactile-vla/page-1.jpg",
+      "/notes/library/tactile-vla/page-2.jpg"
+    ],
+    "summary": "Injects tactile observations and physical contact reasoning into Vision-Language-Action models so policies generalize force-sensitive skills across unseen objects.",
+    "takeaways": [
+      "Connects semantic physical priors stored inside VLMs (fragility, stiffness, friction) with real-time tactile sensor inputs.",
+      "Demonstrates zero-shot adaptation on force-controlled insertion, wiping, and delicate grasping.",
+      "Early foundational paper from the Sentrix Robotics research reading group."
+    ],
+    "tags": [
+      "Tactile-VLA",
+      "Physical Priors",
+      "Force Generalization",
+      "VLA"
+    ]
+  },
+  {
+    "slug": "modern-robotics",
+    "title": "Modern Robotics: C-Space & Rigid Motions (Ch 2 & 3)",
+    "subtitle": "Handwritten notes: Grübler's formula, constraints & SO(3)/SE(3)",
+    "folder": "Robotics / Modern Robotics",
+    "topic": "robotics",
+    "topicLabel": "Kinematics & Control",
+    "date": "Oct 2026",
+    "year": "2026",
+    "notePages": 3,
+    "pdfPath": null,
+    "pdfPages": 0,
+    "pdfMb": 0.0,
+    "coverImage": "/notes/library/modern-robotics/cover.jpg",
+    "galleryImages": [
+      "/notes/library/modern-robotics/page-1.jpg",
+      "/notes/library/modern-robotics/page-2.jpg",
+      "/notes/library/modern-robotics/page-3.jpg",
+      "/notes/library/modern-robotics/page-4.jpg"
+    ],
+    "summary": "Core kinematics foundations from Lynch & Park: degrees of freedom via Grübler's formula, holonomic vs. nonholonomic constraints, workspace vs. taskspace, and rotation matrices.",
+    "takeaways": [
+      "Topology vs. Representation: topology is the physical shape (Earth), while representation is the coordinate map drawn over it.",
+      "Holonomic constraints restrict reachable configurations (train on a track); nonholonomic constraints restrict instantaneous velocities (rolling coin).",
+      "Rigid-body orientation frames R_sb in SO(3) satisfying R^T R = I and det(R) = 1."
+    ],
+    "tags": [
+      "Kinematics",
+      "SO(3)",
+      "Grübler's Formula",
+      "C-Space"
+    ]
+  },
+  {
+    "slug": "forward-kinematics",
+    "title": "Modern Robotics: Ch 4 Forward Kinematics",
+    "subtitle": "Product of Exponentials (PoE) formula & screw axes",
+    "folder": "Robotics / Modern Robotics",
+    "topic": "robotics",
+    "topicLabel": "Kinematics & Control",
+    "date": "Oct 2026",
+    "year": "2026",
+    "notePages": 2,
+    "pdfPath": null,
+    "pdfPages": 0,
+    "pdfMb": 0.0,
+    "coverImage": "/notes/library/forward-kinematics/cover.jpg",
+    "galleryImages": [
+      "/notes/library/forward-kinematics/page-1.png",
+      "/notes/library/forward-kinematics/page-2.jpg"
+    ],
+    "summary": "Handwritten derivations of space-frame and body-frame Product of Exponentials (PoE) forward kinematics without tedious DH parameter frame juggling.",
+    "takeaways": [
+      "Expresses end-effector pose T(theta) = exp([S_1]theta_1)...exp([S_n]theta_n) M using only the home configuration M and joint screw axes.",
+      "Clean geometric interpretation of revolute and prismatic joints in SE(3).",
+      "Directly mirrors the 6+1 DoF manipulator chain modeled on this site."
+    ],
+    "tags": [
+      "Forward Kinematics",
+      "PoE",
+      "SE(3)",
+      "Screw Theory"
+    ]
+  },
+  {
+    "slug": "robotics-pipelines",
+    "title": "End-to-End Robotics Pipelines",
+    "subtitle": "Hierarchical GPU/CPU loops & why tactile data is gold",
+    "folder": "Robotics",
+    "topic": "robotics",
+    "topicLabel": "Kinematics & Control",
+    "date": "Mar 2026",
+    "year": "2026",
+    "notePages": 4,
+    "pdfPath": null,
+    "pdfPages": 0,
+    "pdfMb": 0.0,
+    "coverImage": "/notes/library/robotics-pipelines/cover.jpg",
+    "galleryImages": [],
+    "summary": "Field architecture notes on why real robots split high-level cognitive intent (GPU) from high-rate MPC & motor control (CPU), and what to log.",
+    "takeaways": [
+      "High-level (GPU) predicts hand poses & task intentions; low-level (CPU / MPC) regulates joint angles, velocities, and motor torques.",
+      "Online motor adaptation: adapting cleanly to unexpected contact perturbations without retraining the policy.",
+      "Tactile data is gold: log slip detection, contact force patterns, surface friction, and IMU streams separately from vision."
+    ],
+    "tags": [
+      "System Architecture",
+      "MPC",
+      "Tactile Data",
+      "IMU Logging"
+    ]
+  },
+  {
+    "slug": "td-mpc2",
+    "title": "TD-MPC2: Scalable World Models for Continuous Control",
+    "subtitle": "37-page annotated paper on implicit decoder-free world models",
+    "folder": "Research Papers",
+    "topic": "diffusion",
+    "topicLabel": "RL & World Models",
+    "date": "Sep 2025",
+    "year": "2025",
+    "notePages": 37,
+    "pdfPath": "/notes/library/td-mpc2/paper.pdf",
+    "pdfPages": 31,
+    "pdfMb": 7.5,
+    "coverImage": "/notes/library/td-mpc2/cover.jpg",
+    "galleryImages": [],
+    "summary": "Decoder-free latent world model trained with temporal-difference learning for sample-efficient continuous control across dozens of tasks and embodiments.",
+    "takeaways": [
+      "Predicts dynamics purely in latent space (no pixel reconstruction), scaling cleanly across 80+ continuous control tasks.",
+      "Plans online with MPPI over learned latent trajectories regularized by a Q-function prior.",
+      "Strong multi-embodiment continuous control baseline for locomotion and manipulation."
+    ],
+    "tags": [
+      "World Models",
+      "MPPI",
+      "TD-MPC2",
+      "Continuous Control"
+    ]
+  },
+  {
+    "slug": "birodiff",
+    "title": "BiRoDiff: Diffusion Policies for Bipedal Locomotion",
+    "subtitle": "Annotated bipedal robotics locomotion study from IIT Mandi work",
+    "folder": "Research Papers",
+    "topic": "diffusion",
+    "topicLabel": "RL & World Models",
+    "date": "Jul 2025",
+    "year": "2025",
+    "notePages": 7,
+    "pdfPath": "/notes/library/birodiff/paper.pdf",
+    "pdfPages": 6,
+    "pdfMb": 1.1,
+    "coverImage": "/notes/library/birodiff/cover.jpg",
+    "galleryImages": [],
+    "summary": "Applies conditional diffusion policies to agile bipedal locomotion, generating smooth multi-modal footstep and joint trajectories across uneven terrain.",
+    "takeaways": [
+      "Explores generative diffusion policies as an alternative to unimodal Gaussian RL policies for legged locomotion.",
+      "Studied alongside PPO multi-terrain bipedal locomotion during my IIT Mandi robotics internship."
+    ],
+    "tags": [
+      "Bipedal Locomotion",
+      "Diffusion Policy",
+      "Legged Robotics",
+      "IIT Mandi"
+    ]
+  },
+  {
+    "slug": "ogmp",
+    "title": "OGMP: Oracle Guided Multi-Mode Policies",
+    "subtitle": "14-page annotated paper on agile multi-mode robot control",
+    "folder": "Research Papers",
+    "topic": "robotics",
+    "topicLabel": "RL & World Models",
+    "date": "Aug 2025",
+    "year": "2025",
+    "notePages": 14,
+    "pdfPath": "/notes/library/ogmp/paper.pdf",
+    "pdfPages": 7,
+    "pdfMb": 3.7,
+    "coverImage": "/notes/library/ogmp/cover.jpg",
+    "galleryImages": [],
+    "summary": "Uses privileged oracle guidance to distill agile multi-mode policies capable of transitioning smoothly between distinct dynamic locomotion regimes.",
+    "takeaways": [
+      "Teacher-student privileged distillation bridges simulation ground truth with onboard proprioceptive observations.",
+      "Prevents mode collapse when a single policy must cover multiple agile terrain regimes."
+    ],
+    "tags": [
+      "Privileged Distillation",
+      "Locomotion",
+      "Multi-Mode RL",
+      "Sim-to-Real"
+    ]
+  }
+]

@@ -60,7 +60,7 @@ export const siteDescription =
 
 /** Builds route-specific metadata that also overrides the OG/Twitter titles and canonical URL. */
 export function pageMetadata(title: string, description: string, path: string) {
-  const fullTitle = `${title} — ${siteName}`;
+  const fullTitle = `${title} | ${siteName}`;
   return {
     title,
     description,

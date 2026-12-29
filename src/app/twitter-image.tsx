@@ -7,7 +7,7 @@ export const size = {
 
 export const contentType = "image/png";
 
-const ACCENT = "#00fc35";
+const ACCENT = "#34d399";
 
 export default function TwitterImage() {
   return new ImageResponse(
@@ -18,11 +18,8 @@ export default function TwitterImage() {
           width: "100%",
           height: "100%",
           padding: "48px",
-          background: "#050505",
-          backgroundImage:
-            "linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px)",
-          backgroundSize: "60px 60px",
-          color: "#f2f2f0",
+          background: "#0a0a0a",
+          color: "#ededed",
           fontFamily: "Inter, system-ui, sans-serif",
         }}
       >
@@ -32,8 +29,10 @@ export default function TwitterImage() {
             flexDirection: "column",
             justifyContent: "space-between",
             width: "100%",
-            border: "1px solid rgba(255,255,255,0.18)",
-            padding: "40px",
+            border: "1px solid rgba(255,255,255,0.1)",
+            borderRadius: "16px",
+            background: "#111111",
+            padding: "44px",
           }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
@@ -41,47 +40,44 @@ export default function TwitterImage() {
               style={{
                 display: "flex",
                 alignItems: "center",
-                gap: 12,
+                gap: 10,
                 color: ACCENT,
                 fontSize: 18,
-                letterSpacing: "0.16em",
-                textTransform: "uppercase",
+                fontWeight: 500,
               }}
             >
-              <div style={{ width: 9, height: 9, background: ACCENT }} />
-              Physical AI Researcher
+              <div style={{ width: 9, height: 9, borderRadius: "50%", background: ACCENT }} />
+              CTO @ Sentrix Robotics · Physical AI Researcher
             </div>
             <div
               style={{
                 display: "flex",
-                fontSize: 64,
-                fontWeight: 500,
-                lineHeight: 0.95,
-                letterSpacing: "-0.05em",
+                fontSize: 62,
+                fontWeight: 600,
+                lineHeight: 1.05,
+                letterSpacing: "-0.04em",
               }}
             >
               <span>Pranav Prashant Shewale</span>
             </div>
-            <div style={{ maxWidth: 780, color: "#8f8f8a", fontSize: 26, lineHeight: 1.4 }}>
-              Tactile sensing, sim-to-real reinforcement learning, and perception systems for robots that have to act in the real world.
+            <div style={{ maxWidth: 820, color: "#888888", fontSize: 25, lineHeight: 1.48 }}>
+              Building tactile UMIs, edge-compute robotics hardware, and visuotactile-action policies for dexterous manipulation.
             </div>
           </div>
 
           <div style={{ display: "flex", gap: "10px" }}>
-            {["Projects", "Experience", "Skills", "Contact"].map((item, i) => (
+            {["Work", "Research", "Projects", "Education"].map((item) => (
               <div
                 key={item}
                 style={{
-                  display: "flex",
-                  gap: 10,
-                  border: "1px solid rgba(255,255,255,0.18)",
+                  border: "1px solid rgba(255,255,255,0.1)",
+                  background: "#161616",
+                  borderRadius: "6px",
                   padding: "8px 14px",
                   fontSize: 18,
-                  letterSpacing: "0.08em",
-                  textTransform: "uppercase",
+                  color: "#d4d4d4",
                 }}
               >
-                <span style={{ color: "#55555a" }}>0{i + 1}.</span>
                 {item}
               </div>
             ))}
