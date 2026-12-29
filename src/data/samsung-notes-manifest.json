@@ -1,7 +1,7 @@
 [
   {
     "slug": "pi1",
-    "title": "π₁ — Action-Native Pre-training",
+    "title": "π₁: Action-Native Pre-training",
     "subtitle": "Long-horizon reasoning & dexterous control from Physical Intelligence",
     "folder": "Sentrix / Research",
     "topic": "vla",
@@ -20,7 +20,7 @@
     "summary": "Action treated as a first-class modality from the start of pre-training rather than a late add-on to a frozen VLM, integrating RL directly via an attached value expert.",
     "takeaways": [
       "Starts from a text-only language model (Qwen3 8B) and trains a vision encoder from scratch jointly with actions on internet, egocentric human video, and robot data.",
-      "Single generation expert predicts continuous actions and future video jointly — video prediction is training-only, adding zero inference overhead.",
+      "Single generation expert predicts continuous actions and future video jointly. Video prediction is training-only, adding zero inference overhead.",
       "Integrates RL directly into pre-training via an attached value expert that scores action advantages in a loop."
     ],
     "tags": [
@@ -363,7 +363,7 @@
     "takeaways": [
       "Formulates generative trajectories X:[0,1] -> R^d governed by ODE dX_t/dt = u_t(X_t) with flow map psi_t(x_0).",
       "Works through the closed-form linear ODE proof u_t(x) = -theta*x => psi_t(x_0) = exp(-theta*t)*x_0.",
-      "Step-by-step Euler integration algorithm for sampling continuous trajectories — directly transferable to flow-matching robot policies."
+      "Step-by-step Euler integration algorithm for sampling continuous trajectories, directly transferable to flow-matching robot policies."
     ],
     "tags": [
       "Flow Matching",
@@ -488,7 +488,7 @@
   },
   {
     "slug": "fuse",
-    "title": "FuSe — Multisensory Finetuning for Generalist Policies",
+    "title": "FuSe: Multisensory Finetuning for Generalist Policies",
     "subtitle": "Fusing touch, sound, and vision into pretrained robot policies",
     "folder": "Sentrix / Research",
     "topic": "tactile",
@@ -576,7 +576,7 @@
   },
   {
     "slug": "octo",
-    "title": "OCTO — An Open-Source Generalist Robot Policy",
+    "title": "OCTO: An Open-Source Generalist Robot Policy",
     "subtitle": "Transformer + diffusion action head trained on 800k OXE trajectories",
     "folder": "Sentrix / Research",
     "topic": "vla",
@@ -604,7 +604,7 @@
   },
   {
     "slug": "act",
-    "title": "ACT — Action Chunking with Transformers",
+    "title": "ACT: Action Chunking with Transformers",
     "subtitle": "CVAE + Transformer encoder-decoder for low-cost bimanual imitation",
     "folder": "Sentrix / Research",
     "topic": "vla",
@@ -665,7 +665,7 @@
   },
   {
     "slug": "modern-robotics",
-    "title": "Modern Robotics — C-Space & Rigid Motions (Ch 2 & 3)",
+    "title": "Modern Robotics: C-Space & Rigid Motions (Ch 2 & 3)",
     "subtitle": "Handwritten notes: Grübler's formula, constraints & SO(3)/SE(3)",
     "folder": "Robotics / Modern Robotics",
     "topic": "robotics",
@@ -698,7 +698,7 @@
   },
   {
     "slug": "forward-kinematics",
-    "title": "Modern Robotics — Ch 4: Forward Kinematics",
+    "title": "Modern Robotics: Ch 4 Forward Kinematics",
     "subtitle": "Product of Exponentials (PoE) formula & screw axes",
     "folder": "Robotics / Modern Robotics",
     "topic": "robotics",
@@ -742,7 +742,7 @@
     "pdfMb": 0.0,
     "coverImage": "/notes/library/robotics-pipelines/cover.jpg",
     "galleryImages": [],
-    "summary": "Field architecture notes on why real robots split high-level cognitive intent (GPU) from high-rate MPC & motor control (CPU) — and what to log.",
+    "summary": "Field architecture notes on why real robots split high-level cognitive intent (GPU) from high-rate MPC & motor control (CPU), and what to log.",
     "takeaways": [
       "High-level (GPU) predicts hand poses & task intentions; low-level (CPU / MPC) regulates joint angles, velocities, and motor torques.",
       "Online motor adaptation: adapting cleanly to unexpected contact perturbations without retraining the policy.",
@@ -757,7 +757,7 @@
   },
   {
     "slug": "td-mpc2",
-    "title": "TD-MPC2 — Scalable World Models for Continuous Control",
+    "title": "TD-MPC2: Scalable World Models for Continuous Control",
     "subtitle": "37-page annotated paper on implicit decoder-free world models",
     "folder": "Research Papers",
     "topic": "diffusion",
@@ -785,7 +785,7 @@
   },
   {
     "slug": "birodiff",
-    "title": "BiRoDiff — Diffusion Policies for Bipedal Locomotion",
+    "title": "BiRoDiff: Diffusion Policies for Bipedal Locomotion",
     "subtitle": "Annotated bipedal robotics locomotion study from IIT Mandi work",
     "folder": "Research Papers",
     "topic": "diffusion",
@@ -812,7 +812,7 @@
   },
   {
     "slug": "ogmp",
-    "title": "OGMP — Oracle Guided Multi-Mode Policies",
+    "title": "OGMP: Oracle Guided Multi-Mode Policies",
     "subtitle": "14-page annotated paper on agile multi-mode robot control",
     "folder": "Research Papers",
     "topic": "robotics",

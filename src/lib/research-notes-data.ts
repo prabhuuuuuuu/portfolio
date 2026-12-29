@@ -35,7 +35,7 @@ export type PaperLogItem = {
 export const featuredNotes: HandwrittenNote[] = [
   {
     id: "pi1",
-    title: "π₁ — Action-Native Pre-training",
+    title: "π₁: Action-Native Pre-training",
     subtitle: "Long-horizon reasoning & dexterous control",
     topic: "vla",
     topicLabel: "VLA & Policies",
@@ -47,7 +47,7 @@ export const featuredNotes: HandwrittenNote[] = [
       "Action treated as a first-class modality from the start of pre-training rather than a late add-on to a frozen VLM.",
     takeaways: [
       "Starts from a text-only language model (Qwen3 8B) and trains a vision encoder from scratch jointly with actions on internet, egocentric human video, and robot data.",
-      "Single generation expert predicts continuous actions and future video jointly — video prediction is training-only, so it adds zero inference overhead.",
+      "Single generation expert predicts continuous actions and future video jointly. Video prediction is training-only, so it adds zero inference overhead.",
       "Integrates RL directly into pre-training via an attached value expert that scores action advantages in a loop.",
     ],
     tags: ["VLA", "Action-Native", "Value Expert", "RL Pre-training"],
@@ -115,7 +115,7 @@ export const featuredNotes: HandwrittenNote[] = [
   },
   {
     id: "act",
-    title: "ACT — Action Chunking with Transformers",
+    title: "ACT: Action Chunking with Transformers",
     subtitle: "CVAE + Transformer encoder-decoder for imitation",
     topic: "vla",
     topicLabel: "VLA & Policies",
@@ -148,7 +148,7 @@ export const featuredNotes: HandwrittenNote[] = [
     takeaways: [
       "Formulates generative trajectories X:[0,1] → R^d governed by ODE dX_t/dt = u_t(X_t) with flow map ψ_t(x_0).",
       "Works through the closed-form linear ODE proof u_t(x) = -θx ⇒ ψ_t(x_0) = exp(-θt)x_0.",
-      "Step-by-step Euler integration algorithm for sampling continuous trajectories — directly transferable to flow-matching robot policies.",
+      "Step-by-step Euler integration algorithm for sampling continuous trajectories, directly transferable to flow-matching robot policies.",
     ],
     tags: ["Flow Matching", "ODEs", "Vector Fields", "Generative Control"],
     accentColor: "#9c4d7a",
@@ -164,7 +164,7 @@ export const featuredNotes: HandwrittenNote[] = [
     image: "/notes/robotics-pipelines.jpg",
     paperTone: "dark",
     summary:
-      "Why real robots rarely run pure monolithic end-to-end loops — splitting high-level cognitive intent (GPU) from high-rate MPC & motor control (CPU).",
+      "Why real robots rarely run pure monolithic end-to-end loops, splitting high-level cognitive intent (GPU) from high-rate MPC & motor control (CPU).",
     takeaways: [
       "High-level (GPU) predicts hand poses & task intentions; low-level (CPU / MPC) regulates joint angles, velocities, and motor torques.",
       "Online motor adaptation: adapting cleanly to unexpected contact perturbations without retraining the policy.",
@@ -175,7 +175,7 @@ export const featuredNotes: HandwrittenNote[] = [
   },
   {
     id: "modern-robotics",
-    title: "Modern Robotics — C-Space & Rigid Motions",
+    title: "Modern Robotics: C-Space & Rigid Motions",
     subtitle: "Grübler's formula, constraints & SO(3) rotations",
     topic: "robotics",
     topicLabel: "Robotics Hacking",
@@ -246,7 +246,7 @@ export const paperReadingLog: PaperLogItem[] = [
     kind: "Paper",
   },
   {
-    title: "MIT 6.S184 — Flow Matching & Diffusion",
+    title: "MIT 6.S184: Flow Matching & Diffusion",
     subtitle: "Continuous-time vector fields, probability paths, and ODE samplers",
     topic: "diffusion",
     topicLabel: "Diffusion",

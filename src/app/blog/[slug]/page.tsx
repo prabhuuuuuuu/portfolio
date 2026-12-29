@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!post) return { title: "Note not found" };
 
   const image = post.cover ?? "/opengraph-image";
-  const fullTitle = `${post.title} — ${siteName}`;
+  const fullTitle = `${post.title} | ${siteName}`;
 
   return {
     title: post.title,

@@ -34,7 +34,7 @@ export function NoteReaderView({
   if (note.coverImage) {
     sheetImages.push({
       src: note.coverImage,
-      caption: `Samsung Notes handwritten sheet — ${note.folder}`,
+      caption: `Samsung Notes handwritten sheet (${note.folder})`,
     });
   }
   note.galleryImages.forEach((src, idx) => {

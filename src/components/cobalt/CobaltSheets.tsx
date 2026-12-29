@@ -49,7 +49,7 @@ function ExperienceView() {
           </h1>
           <p className="sec-lede">
             Tactile robotics hardware, physical AI research, quantized edge
-            vision, and scalable ML infrastructure — plus published work and
+            vision, and scalable ML infrastructure, plus published work and
             academic foundations.
           </p>
         </div>
@@ -180,7 +180,7 @@ function ProjectsView() {
           </h1>
           <p className="sec-lede">
             Edge-native VLAs, prompt-driven segmentation, clinical vision, and
-            autonomous systems — pick any build below to inspect without endless
+            autonomous systems. Pick any build below to inspect without endless
             scrolling.
           </p>
         </div>
@@ -697,7 +697,7 @@ function RecsView({ onNavigate }: { onNavigate: (hash: string) => void }) {
           <span className="city__name">Hardware Bench</span>
           <span className="city__blurb">
             Jetson Orin 16GB, MemryX edge accelerators, ESP32-C6 motor bridges,
-            wrist cameras, and Sentrix tactile UMI gloves — the kit behind my
+            wrist cameras, and Sentrix tactile UMI gloves: the kit behind my
             edge-native robotics stack.
           </span>
           <span className="city__go">

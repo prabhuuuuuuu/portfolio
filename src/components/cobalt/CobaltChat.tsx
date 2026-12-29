@@ -32,7 +32,7 @@ function answerQuestion(question: string): { text: string; refs: ChatRef[] } {
 
   if (q.includes("arm") || q.includes("dof") || q.includes("lamp") || q.includes("robot") && q.includes("site")) {
     return {
-      text: "The hero replaces the classic desk lamp with a **6+1 DoF articulated robotic arm** (J1 base turret yaw, J2 shoulder pitch, J3 elbow pitch, J4 forearm roll, J5 wrist pitch, J6 tool flange roll, plus a **+1 DoF parallel-jaw tactile gripper** cradling the optical light head).\n\nHovering any menu item drives a real-time damped-spring kinematic chain and aims the 4-cone stippled light beam directly onto it — clicking triggers a wrist nod and tactile gripper pinch before expanding the paper sheet. Try clicking the arm itself to make it wave!",
+      text: "The hero replaces the classic desk lamp with a **6+1 DoF articulated robotic arm** (J1 base turret yaw, J2 shoulder pitch, J3 elbow pitch, J4 forearm roll, J5 wrist pitch, J6 tool flange roll, plus a **+1 DoF parallel-jaw tactile gripper** with a top-mounted optical light).\n\nMoving your cursor drives a real-time damped-spring kinematic chain and aims the 4-cone stippled light beam directly at it. Clicking pinches the tactile gripper jaws and triggers a wrist nod before expanding any paper sheet. You can also click the arm itself to make it wave!",
       refs: [{ href: "#projects", label: "see robotics projects" }],
     };
   }
@@ -110,7 +110,7 @@ function answerQuestion(question: string): { text: string; refs: ChatRef[] } {
     }).slice(0, 3);
     const chosen = matching.length ? matching : WRITING_ENTRIES.slice(0, 3);
     return {
-      text: `I keep handwritten Samsung Notes breakdowns of robotics papers and derivations — including **π₁**, **TacDiffusion**, **TouchScale**, **ACT**, **MIT 6.S184 Flow Matching**, and **Modern Robotics**.`,
+      text: `I keep handwritten Samsung Notes breakdowns of robotics papers and derivations, including **π₁**, **TacDiffusion**, **TouchScale**, **ACT**, **MIT 6.S184 Flow Matching**, and **Modern Robotics**.`,
       refs: chosen.map((w) => ({
         href: `#writings/${w.slug}`,
         label: w.title,
@@ -120,7 +120,7 @@ function answerQuestion(question: string): { text: string; refs: ChatRef[] } {
 
   // Fallback comprehensive bio response
   return {
-    text: `I'm **${OWNER.fullName}** — Co-Founder & CTO at **Sentrix Robotics**, Physical AI Research Fellow at **MJAK Labs**, and a BTech CSE student at **VIT Chennai**.\n\nMy work sits at the intersection of tactile hardware (UMI & sensor gloves), edge-native VLAs on Jetson Orin & MemryX, and dexterous robot learning. Ask me about Sentrix, LBYR, my ICVGIP 2025 paper, or my handwritten robotics notes!`,
+    text: `I'm **${OWNER.fullName}**, Co-Founder & CTO at **Sentrix Robotics**, Physical AI Research Fellow at **MJAK Labs**, and a BTech CSE student at **VIT Chennai**.\n\nMy work sits at the intersection of tactile hardware (UMI & sensor gloves), edge-native VLAs on Jetson Orin & MemryX, and dexterous robot learning. Ask me about Sentrix, LBYR, my ICVGIP 2025 paper, or my handwritten robotics notes!`,
     refs: [
       { href: "#experience", label: "experience" },
       { href: "#projects", label: "projects" },
