@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import {
@@ -19,9 +19,15 @@ export function CobaltNotesPage() {
 
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<string>("all");
+  const tabsRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     applyProceduralGrain();
+    const raf = window.requestAnimationFrame(() => {
+      const activeTab = tabsRef.current?.querySelector<HTMLElement>(".tab.is-on");
+      activeTab?.scrollIntoView({ behavior: "auto", inline: "center", block: "nearest" });
+    });
+    return () => window.cancelAnimationFrame(raf);
   }, []);
 
   const activeNote = useMemo(
@@ -126,7 +132,7 @@ export function CobaltNotesPage() {
           <span>{OWNER.name}</span>
         </Link>
 
-        <nav className="tabs" aria-label="Portfolio sections">
+        <nav ref={tabsRef} className="tabs tabs--archive" aria-label="Portfolio sections">
           {MENU_ITEMS.map((item) => (
             <Link key={item.id} href={`/#${item.id}`} className="tab">
               <span className="tab__pool" aria-hidden="true">
@@ -184,14 +190,12 @@ export function CobaltNotesPage() {
         ) : (
           <>
             <header className="sec-head">
-              <div>
-                <h1 className="sec-title">research notes</h1>
-                <p className="sec-lede">
-                  notes i made while studying various research papers and
-                  courses, will keep this one updated · last updated Dec 29,
-                  2026.
-                </p>
-              </div>
+              <h1 className="sec-title">research notes</h1>
+              <p className="sec-lede">
+                notes i made while studying various research papers and
+                courses, will keep this one updated · last updated Dec 29,
+                2026.
+              </p>
               <SectionSpotArt kind="writings" />
             </header>
 

@@ -38,13 +38,16 @@ export function CobaltPortfolio() {
   useEffect(() => {
     document.documentElement.classList.add("cobalt-root");
     applyProceduralGrain();
-    setRoute(parseHash(window.location.hash));
+    const raf = window.requestAnimationFrame(() => {
+      setRoute(parseHash(window.location.hash));
+    });
 
     const onHashChange = () => {
       setRoute(parseHash(window.location.hash));
     };
     window.addEventListener("hashchange", onHashChange);
     return () => {
+      window.cancelAnimationFrame(raf);
       document.documentElement.classList.remove("cobalt-root");
       window.removeEventListener("hashchange", onHashChange);
     };

@@ -43,16 +43,14 @@ function ExperienceView() {
   return (
     <>
       <header className="sec-head">
-        <div>
-          <h1 className="sec-title" data-sheet-title tabIndex={-1}>
-            experience
-          </h1>
-          <p className="sec-lede">
-            Tactile robotics hardware, physical AI research, quantized edge
-            vision, and scalable ML infrastructure, plus published work and
-            academic foundations.
-          </p>
-        </div>
+        <h1 className="sec-title" data-sheet-title tabIndex={-1}>
+          experience
+        </h1>
+        <p className="sec-lede">
+          Tactile robotics hardware, physical AI research, quantized edge
+          vision, and scalable ML infrastructure, plus published work and
+          academic foundations.
+        </p>
         <SectionSpotArt kind="experience" />
       </header>
 
@@ -174,16 +172,14 @@ function ProjectsView() {
   return (
     <>
       <header className="sec-head sec-head--compact">
-        <div>
-          <h1 className="sec-title" data-sheet-title tabIndex={-1}>
-            projects
-          </h1>
-          <p className="sec-lede">
-            Edge-native VLAs, prompt-driven segmentation, clinical vision, and
-            autonomous systems. Pick any build below to inspect without endless
-            scrolling.
-          </p>
-        </div>
+        <h1 className="sec-title" data-sheet-title tabIndex={-1}>
+          projects
+        </h1>
+        <p className="sec-lede">
+          Edge-native VLAs, prompt-driven segmentation, clinical vision, and
+          autonomous systems. Pick any build below to inspect without endless
+          scrolling.
+        </p>
         <SectionSpotArt kind="projects" />
       </header>
 
@@ -342,18 +338,16 @@ function WritingsView({
   return (
     <>
       <header className="sec-head">
-        <div>
-          <h1 className="sec-title" data-sheet-title tabIndex={-1}>
-            writings
-          </h1>
-          <p className="sec-lede">
-            notes i made while studying various research papers and courses,
-            will keep this one updated · last updated Dec 29, 2026.{" "}
-            <a className="ink-link" href="/notes">
-              visual grid <CobaltIcon name="arrow" />
-            </a>
-          </p>
-        </div>
+        <h1 className="sec-title" data-sheet-title tabIndex={-1}>
+          writings
+        </h1>
+        <p className="sec-lede">
+          notes i made while studying various research papers and courses,
+          will keep this one updated · last updated Dec 29, 2026.{" "}
+          <a className="ink-link" href="/notes">
+            visual grid <CobaltIcon name="arrow" />
+          </a>
+        </p>
         <SectionSpotArt kind="writings" />
       </header>
 
@@ -456,9 +450,10 @@ function JourneyView({
       raf = 0;
       const scrollerRect = scroller.getBoundingClientRect();
       const jrRect = jr.getBoundingClientRect();
-      const triggerY = scrollerRect.top + scrollerRect.height * 0.62;
-      const total = Math.max(1, jrRect.height - 230);
-      const progress = Math.max(0, Math.min(1, (triggerY - jrRect.top) / total));
+      const ratio = window.innerWidth <= 759 ? 0.85 : 0.72;
+      const triggerY = scrollerRect.top + scrollerRect.height * ratio;
+      const total = Math.max(1, jrRect.height - 220);
+      const progress = Math.max(0.18, Math.min(1, (triggerY - jrRect.top) / total));
       jr.style.setProperty("--drawn", progress.toFixed(4));
 
       const nextReached: Record<string, boolean> = {};
@@ -498,15 +493,13 @@ function JourneyView({
   return (
     <>
       <header className="sec-head sec-head--bare">
-        <div>
-          <h1 className="sec-title" data-sheet-title tabIndex={-1}>
-            journey
-          </h1>
-          <p className="sec-lede">
-            From Karad to Chennai, the Himalayas, edge silicon, and building
-            tactile robotics from scratch.
-          </p>
-        </div>
+        <h1 className="sec-title" data-sheet-title tabIndex={-1}>
+          journey
+        </h1>
+        <p className="sec-lede">
+          From Karad to Chennai, the Himalayas, edge silicon, and building
+          tactile robotics from scratch.
+        </p>
       </header>
 
       <div ref={jrRef} className="jr">
@@ -592,15 +585,13 @@ function RecsView({ onNavigate }: { onNavigate: (hash: string) => void }) {
   return (
     <>
       <header className="sec-head">
-        <div>
-          <h1 className="sec-title" data-sheet-title tabIndex={-1}>
-            recs
-          </h1>
-          <p className="sec-lede">
-            Papers, textbooks, and hardware benches I keep coming back to when
-            building tactile manipulators and generalist robot policies.
-          </p>
-        </div>
+        <h1 className="sec-title" data-sheet-title tabIndex={-1}>
+          recs
+        </h1>
+        <p className="sec-lede">
+          Papers, textbooks, and hardware benches I keep coming back to when
+          building tactile manipulators and generalist robot policies.
+        </p>
         <SectionSpotArt kind="recs" />
       </header>
 
@@ -736,8 +727,23 @@ export function CobaltSheets({
 }: Props) {
   const sheetRef = useRef<HTMLDivElement | null>(null);
   const scrollRef = useRef<HTMLDivElement | null>(null);
+  const tabsRef = useRef<HTMLElement | null>(null);
   const [renderedRoute, setRenderedRoute] = useState<SheetRoute>(route);
   const wasOpenRef = useRef(false);
+
+  if (route && route !== renderedRoute) {
+    setRenderedRoute(route);
+  }
+
+  // Keep active section tab centered/visible on narrow screens
+  useEffect(() => {
+    if (!renderedRoute?.section) return;
+    const raf = window.requestAnimationFrame(() => {
+      const activeTab = tabsRef.current?.querySelector<HTMLElement>(".tab.is-on");
+      activeTab?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+    });
+    return () => window.cancelAnimationFrame(raf);
+  }, [renderedRoute?.section]);
 
   // Sync renderedRoute and run GSAP clip-path circle iris open/close
   useEffect(() => {
@@ -760,7 +766,6 @@ export function CobaltSheets({
     };
 
     if (route) {
-      setRenderedRoute(route);
       document.documentElement.classList.add("sheet-open");
 
       if (scrollRef.current) {
@@ -808,7 +813,7 @@ export function CobaltSheets({
       gsap.killTweensOf(sheet);
       if (reducedMotion) {
         gsap.set(sheet, { visibility: "hidden", opacity: 0, clipPath: "none" });
-        setRenderedRoute(null);
+        window.requestAnimationFrame(() => setRenderedRoute(null));
       } else {
         gsap.fromTo(
           sheet,
@@ -873,7 +878,7 @@ export function CobaltSheets({
                 <span>{OWNER.name}</span>
               </button>
 
-              <nav className="tabs" aria-label="Sections">
+              <nav ref={tabsRef} className="tabs" aria-label="Sections">
                 {MENU_ITEMS.map((item) => {
                   const isOn = currentSection === item.id;
                   return (
